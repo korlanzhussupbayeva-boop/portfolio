@@ -1,0 +1,35 @@
+/* ── Google Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* ── Masking Renta — "I'm Korlan" only (h1) ── */
+@font-face {
+  font-family: 'MaskingRenta';
+  src: url('/fonts/MaskingRenta.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── Octarine — all other headings (h2, h3, h4) ── */
+@font-face {
+  font-family: 'Octarine';
+  src: url('/fonts/Octarine-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Octarine';
+  src: url('/fonts/Octarine-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── Font variables ── */
+:root {
+  --font-h1: 'MaskingRenta', system-ui, sans-serif;
+  --font-heading: 'Octarine', system-ui, sans-serif;
+  --font-body: 'Outfit', system-ui, sans-serif;
+}
